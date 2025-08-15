@@ -1,0 +1,27 @@
+{
+  "name": "zap-connector",
+  "version": "0.0.1",
+  "description": "A WhatsApp connector to be used as bridge to Gemini",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "whtasapp",
+    "llm",
+    "gemini"
+  ],
+  "author": "Victor Viana",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "node-cron": "^4.2.1",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.32.0"
+  }
+}
